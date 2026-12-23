@@ -46,7 +46,7 @@ I'm currently strengthening my Machine Learning fundamentals, along with statist
 
 <div align="center">
 
-### 💻 Programming Languages
+### 💻 Languages
 
 <img src="https://skillicons.dev/icons?i=python,html" alt="Python and HTML" />
 
